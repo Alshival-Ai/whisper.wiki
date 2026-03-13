@@ -11,6 +11,7 @@ Last updated: 2026-03-13
 - Updated Python worker capture stack from `soundcard` to `sounddevice` for improved stability with CUDA model inference.
 - Added source-disable environment toggles (`WHISPER_DISABLE_MIC`, `WHISPER_DISABLE_LOOPBACK`).
 - Clarified packaged-app log location under `%LocalAppData%\Packages\...\LocalCache\Local\Whisper\logs`.
+- Added git push troubleshooting for credential flow and first-push branch creation.
 
 ### Current app shell (WinUI 3)
 
@@ -62,6 +63,7 @@ Last updated: 2026-03-13
 - Packaged run: `%LocalAppData%\Packages\<app-package>\LocalCache\Local\Whisper\logs`
 
 For full setup and troubleshooting, see [Live Meeting Transcription](Live-Meeting-Transcription.md).
+For git push issues, see [Git Push Troubleshooting](Git-Push-Troubleshooting.md).
 
 ### Responsive behavior
 
